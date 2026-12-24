@@ -1,5 +1,16 @@
 # OpenCode for Termux (Android aarch64)
 
+# Update: opencode is not in mainline termux, you can install it there:
+OpenCode is in Termux's default repository:
+```
+pkg install opencode
+opencode
+```
+
+Thanks for using this when opencode did not exist there. I will likely archive this repo soon unless anyone has some objection.
+
+# The rest of the repo
+
 Build system for cross-compiling [OpenCode](https://github.com/anomalyco/opencode) to run natively on Android devices via [Termux](https://termux.dev/).
 
 OpenCode is an AI-powered coding assistant for the terminal. It uses [Bun](https://bun.sh/) as its JavaScript runtime and compiles to a standalone binary via `bun build --compile`. Since Bun has no official Android support ([marked "not planned"](https://github.com/oven-sh/bun/issues/9)), this project cross-compiles Bun itself from source for Android/aarch64, including the full WebKit/JavaScriptCore engine.
